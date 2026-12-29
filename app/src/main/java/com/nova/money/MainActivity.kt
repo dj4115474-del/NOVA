@@ -1,7 +1,7 @@
 package com.nova.money
 
 import android.os.Bundle
-import androidx.activity.ComponentActivity
+import androidx.fragment.app.FragmentActivity
 import androidx.activity.compose.setContent
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
@@ -41,7 +41,7 @@ private val Soft = Color(0xFF9AA8BD)
 private val Positive = Color(0xFF35D49A)
 private val Negative = Color(0xFFFF647C)
 
-class MainActivity : ComponentActivity() {
+class MainActivity : FragmentActivity() {
     private lateinit var security: LocalSecurity
     private lateinit var dao: FinanceDao
 
