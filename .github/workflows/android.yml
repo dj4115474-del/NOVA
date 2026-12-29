@@ -2,9 +2,9 @@ name: NOVA Android Build
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "android-app" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "main", "android-app" ]
   workflow_dispatch:
 
 permissions:
